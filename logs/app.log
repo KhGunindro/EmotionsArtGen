@@ -1,0 +1,791 @@
+2025-11-07 19:37:39,900 | INFO | fine_tune | Loading dataset...
+2025-11-07 19:37:56,973 | INFO | fine_tune | Tokenizing dataset...
+2025-11-07 19:37:59,732 | INFO | fine_tune | Detected num_labels=43410
+2025-11-07 19:59:36,236 | INFO | fine_tune | Loading dataset...
+2025-11-07 19:59:43,446 | INFO | fine_tune | Tokenizing dataset...
+2025-11-07 20:05:52,059 | INFO | fine_tune | Loading dataset...
+2025-11-07 20:05:59,250 | INFO | fine_tune | Tokenizing dataset...
+2025-11-07 20:06:03,612 | INFO | fine_tune | Using num_labels=28
+2025-11-07 20:10:20,432 | INFO | fine_tune | Loading dataset...
+2025-11-07 20:10:27,384 | INFO | fine_tune | Tokenizing dataset...
+2025-11-07 20:10:28,935 | INFO | fine_tune | Using num_labels=28
+2025-11-07 20:30:28,326 | INFO | fine_tune | Loading dataset...
+2025-11-07 20:30:37,230 | INFO | fine_tune | Tokenizing dataset...
+2025-11-07 20:30:38,830 | INFO | fine_tune | Using num_labels=28
+2025-11-07 20:30:38,830 | INFO | fine_tune | Loading base model weights (will replace classifier head manually)...
+2025-11-07 20:30:39,542 | INFO | fine_tune | Replaced classifier head → nn.Linear(768, 28)
+2025-11-07 20:32:25,727 | INFO | fine_tune | Loading dataset...
+2025-11-07 20:32:32,476 | INFO | fine_tune | Tokenizing dataset...
+2025-11-07 20:32:33,700 | INFO | fine_tune | Using num_labels=28
+2025-11-07 20:32:33,700 | INFO | fine_tune | Loading base model weights (will replace classifier head manually)...
+2025-11-07 20:32:34,420 | INFO | fine_tune | Replaced classifier head → nn.Linear(768, 28)
+2025-11-07 20:33:11,081 | INFO | fine_tune | Loading dataset...
+2025-11-07 20:33:18,723 | INFO | fine_tune | Tokenizing dataset...
+2025-11-07 20:33:19,962 | INFO | fine_tune | Using num_labels=28
+2025-11-07 20:33:19,962 | INFO | fine_tune | Loading base model weights (will replace classifier head manually)...
+2025-11-07 20:33:21,045 | INFO | fine_tune | Replaced classifier head → nn.Linear(768, 28)
+2025-11-07 20:35:01,336 | INFO | fine_tune | Loading dataset...
+2025-11-07 20:35:14,078 | INFO | fine_tune | Tokenizing dataset...
+2025-11-07 20:35:15,300 | INFO | fine_tune | Using num_labels=28
+2025-11-07 20:35:15,300 | INFO | fine_tune | Loading base model weights (will replace classifier head manually)...
+2025-11-07 20:35:16,063 | INFO | fine_tune | Replaced classifier head → nn.Linear(768, 28)
+2025-11-07 20:46:52,148 | INFO | fine_tune | Loading dataset...
+2025-11-07 20:46:58,801 | INFO | fine_tune | Tokenizing dataset...
+2025-11-07 20:47:00,024 | INFO | fine_tune | Using num_labels=28
+2025-11-07 20:47:00,024 | INFO | fine_tune | Loading base model weights (will replace classifier head manually)...
+2025-11-07 20:47:00,733 | INFO | fine_tune | Replaced classifier head → nn.Linear(768, 28)
+2025-11-07 20:47:00,733 | WARNING | fine_tune | Disabling load_best_model_at_end because save/eval strategies differ.
+2025-11-07 20:47:00,959 | INFO | fine_tune | Starting training...
+2025-11-07 20:49:43,242 | INFO | fine_tune | Loading dataset...
+2025-11-07 20:49:50,521 | INFO | fine_tune | Tokenizing dataset...
+2025-11-07 20:49:53,177 | INFO | fine_tune | Using num_labels=28
+2025-11-07 20:49:53,177 | INFO | fine_tune | Loading base model weights (will replace classifier head manually)...
+2025-11-07 20:49:53,886 | INFO | fine_tune | Replaced classifier head → nn.Linear(768, 28)
+2025-11-07 20:49:53,886 | WARNING | fine_tune | Disabling load_best_model_at_end because save/eval strategies differ.
+2025-11-07 20:49:54,086 | INFO | fine_tune | Starting training...
+2025-11-07 20:51:32,988 | INFO | fine_tune | Loading dataset...
+2025-11-07 20:51:39,671 | INFO | fine_tune | Tokenizing dataset...
+2025-11-07 21:10:04,602 | INFO | fine_tune | Loading dataset...
+2025-11-07 21:10:12,903 | INFO | fine_tune | Tokenizing dataset...
+2025-11-07 21:10:13,253 | INFO | fine_tune | Using num_labels=28
+2025-11-07 21:10:13,254 | INFO | fine_tune | Loading base model weights (will replace classifier head manually)...
+2025-11-07 21:10:14,078 | INFO | fine_tune | Replaced classifier head → nn.Linear(768, 28)
+2025-11-07 21:10:14,078 | WARNING | fine_tune | Disabling load_best_model_at_end because save/eval strategies differ.
+2025-11-07 21:10:14,279 | INFO | fine_tune | Starting training...
+2025-11-07 21:11:18,784 | INFO | fine_tune | Loading dataset...
+2025-11-07 21:11:25,848 | INFO | fine_tune | Tokenizing dataset...
+2025-11-07 21:11:26,206 | INFO | fine_tune | Using num_labels=28
+2025-11-07 21:11:26,206 | INFO | fine_tune | Loading base model weights (will replace classifier head manually)...
+2025-11-07 21:11:27,034 | INFO | fine_tune | Replaced classifier head → nn.Linear(768, 28)
+2025-11-07 21:11:27,034 | WARNING | fine_tune | Disabling load_best_model_at_end because save/eval strategies differ.
+2025-11-07 21:11:27,245 | INFO | fine_tune | Starting training...
+2025-11-07 21:12:33,427 | INFO | fine_tune | Loading dataset...
+2025-11-07 21:12:41,028 | INFO | fine_tune | Tokenizing dataset...
+2025-11-07 21:13:29,829 | INFO | fine_tune | Loading dataset...
+2025-11-07 21:13:37,701 | INFO | fine_tune | Tokenizing dataset...
+2025-11-07 21:13:39,451 | INFO | fine_tune | Using num_labels=28
+2025-11-07 21:13:39,451 | INFO | fine_tune | Loading base model weights (will replace classifier head manually)...
+2025-11-07 21:13:40,246 | INFO | fine_tune | Replaced classifier head → nn.Linear(768, 28)
+2025-11-07 21:13:40,247 | WARNING | fine_tune | Disabling load_best_model_at_end because save/eval strategies differ.
+2025-11-07 21:13:40,467 | INFO | fine_tune | Starting training...
+2025-11-07 21:26:50,508 | INFO | fine_tune | Loading dataset...
+2025-11-07 21:26:57,611 | INFO | fine_tune | Tokenizing dataset...
+2025-11-07 21:26:57,961 | INFO | fine_tune | Using num_labels=28
+2025-11-07 21:26:57,961 | INFO | fine_tune | Loading model with correct configuration...
+2025-11-07 21:26:58,782 | INFO | fine_tune | Model classifier shape: torch.Size([28, 768])
+2025-11-07 21:26:58,782 | WARNING | fine_tune | Disabling load_best_model_at_end because save/eval strategies differ.
+2025-11-07 21:26:58,974 | INFO | fine_tune | Starting training...
+2025-11-07 22:00:11,162 | INFO | fine_tune | Evaluation metrics: {'eval_loss': 1.3674025535583496, 'eval_accuracy': 0.5834869148544047, 'eval_f1': 0.5707978870678256, 'eval_runtime': 27.2086, 'eval_samples_per_second': 199.422, 'eval_steps_per_second': 6.248, 'epoch': 3.0}
+2025-11-07 22:00:11,331 | INFO | fine_tune | Saved training plots: {'loss_path': './models/fine_tuned_emotion_model/plots/loss_curve.png', 'acc_path': './models/fine_tuned_emotion_model/plots/accuracy_curve.png'}
+2025-11-07 22:06:03,366 | INFO | modules.data_collector | Saved 8 posts to data/raw_reddit_data.json
+2025-11-07 22:06:03,392 | INFO | models.emotion_detector | Loading emotion model from models/fine_tuned_emotion_model on device cuda
+2025-11-07 22:06:03,675 | INFO | models.art_mapper_model | Initialized EmotionToArtMapper input_dim=28, output_dim=5
+2025-11-07 22:06:03,675 | INFO | modules.art_mapper | Using randomly initialized mapper (consider training it).
+2025-11-07 22:06:03,675 | INFO | main_pipeline | [0] Processing: Example news headline 0
+2025-11-07 22:06:04,010 | INFO | modules.art_generator | Saved procedural art to outputs/art_0.png
+2025-11-07 22:06:04,010 | INFO | modules.visualizer | Saved metadata entry for outputs/art_0.png
+2025-11-07 22:06:04,010 | INFO | main_pipeline | [1] Processing: Example news headline 1
+2025-11-07 22:06:04,178 | INFO | modules.art_generator | Saved procedural art to outputs/art_1.png
+2025-11-07 22:06:04,178 | INFO | modules.visualizer | Saved metadata entry for outputs/art_1.png
+2025-11-07 22:06:04,178 | INFO | main_pipeline | [2] Processing: Example news headline 2
+2025-11-07 22:06:04,343 | INFO | modules.art_generator | Saved procedural art to outputs/art_2.png
+2025-11-07 22:06:04,343 | INFO | modules.visualizer | Saved metadata entry for outputs/art_2.png
+2025-11-07 22:06:04,343 | INFO | main_pipeline | [3] Processing: Example news headline 3
+2025-11-07 22:06:04,512 | INFO | modules.art_generator | Saved procedural art to outputs/art_3.png
+2025-11-07 22:06:04,512 | INFO | modules.visualizer | Saved metadata entry for outputs/art_3.png
+2025-11-07 22:06:04,512 | INFO | main_pipeline | [4] Processing: Example news headline 4
+2025-11-07 22:06:04,680 | INFO | modules.art_generator | Saved procedural art to outputs/art_4.png
+2025-11-07 22:06:04,681 | INFO | modules.visualizer | Saved metadata entry for outputs/art_4.png
+2025-11-07 22:06:04,681 | INFO | main_pipeline | [5] Processing: Example news headline 5
+2025-11-07 22:06:04,850 | INFO | modules.art_generator | Saved procedural art to outputs/art_5.png
+2025-11-07 22:06:04,851 | INFO | modules.visualizer | Saved metadata entry for outputs/art_5.png
+2025-11-07 22:06:04,851 | INFO | main_pipeline | [6] Processing: Example news headline 6
+2025-11-07 22:06:05,018 | INFO | modules.art_generator | Saved procedural art to outputs/art_6.png
+2025-11-07 22:06:05,019 | INFO | modules.visualizer | Saved metadata entry for outputs/art_6.png
+2025-11-07 22:06:05,019 | INFO | main_pipeline | [7] Processing: Example news headline 7
+2025-11-07 22:06:05,185 | INFO | modules.art_generator | Saved procedural art to outputs/art_7.png
+2025-11-07 22:06:05,185 | INFO | modules.visualizer | Saved metadata entry for outputs/art_7.png
+2025-11-07 22:06:05,185 | INFO | main_pipeline | Pipeline completed.
+2025-11-08 00:21:34,044 | INFO | models.emotion_detector | Loading emotion model from models/fine_tuned_emotion_model on device cuda
+2025-11-08 00:22:56,616 | INFO | modules.data_collector | Saved 8 posts to data/raw_reddit_data.json
+2025-11-08 00:22:56,648 | INFO | models.emotion_detector | Loading emotion model from models/fine_tuned_emotion_model on device cuda
+2025-11-08 00:22:56,951 | INFO | models.art_mapper_model | Initialized EmotionToArtMapper input_dim=28, output_dim=5
+2025-11-08 00:22:56,951 | INFO | modules.art_mapper | Using randomly initialized mapper (consider training it).
+2025-11-08 00:22:56,951 | INFO | main_pipeline | [0] Processing: Example news headline 0
+2025-11-08 00:34:21,431 | INFO | main_pipeline | Starting pipeline...
+2025-11-08 00:34:21,431 | INFO | modules.data_collector | Saved 8 posts to data/raw_reddit_data.json
+2025-11-08 00:34:21,432 | INFO | main_pipeline | Initializing emotion detector...
+2025-11-08 00:34:21,458 | INFO | models.emotion_detector | Loading emotion model from models/fine_tuned_emotion_model on device cuda
+2025-11-08 00:34:21,758 | INFO | main_pipeline | Initializing art mapper...
+2025-11-08 00:34:21,759 | INFO | models.art_mapper_model | Initialized EmotionToArtMapper input_dim=28, output_dim=5
+2025-11-08 00:34:21,759 | INFO | modules.art_mapper | Using randomly initialized mapper (consider training it).
+2025-11-08 00:34:21,759 | INFO | main_pipeline | [1/8] Processing: Example news headline 0
+2025-11-08 00:34:21,897 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.974)
+2025-11-08 00:34:21,897 | ERROR | main_pipeline |   Error processing title 'Example news headline 0': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 00:34:21,897 | INFO | main_pipeline | [2/8] Processing: Example news headline 1
+2025-11-08 00:34:21,901 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.970)
+2025-11-08 00:34:21,902 | ERROR | main_pipeline |   Error processing title 'Example news headline 1': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 00:34:21,902 | INFO | main_pipeline | [3/8] Processing: Example news headline 2
+2025-11-08 00:34:21,906 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:34:21,906 | ERROR | main_pipeline |   Error processing title 'Example news headline 2': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 00:34:21,906 | INFO | main_pipeline | [4/8] Processing: Example news headline 3
+2025-11-08 00:34:21,911 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.966)
+2025-11-08 00:34:21,911 | ERROR | main_pipeline |   Error processing title 'Example news headline 3': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 00:34:21,911 | INFO | main_pipeline | [5/8] Processing: Example news headline 4
+2025-11-08 00:34:21,915 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:34:21,915 | ERROR | main_pipeline |   Error processing title 'Example news headline 4': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 00:34:21,916 | INFO | main_pipeline | [6/8] Processing: Example news headline 5
+2025-11-08 00:34:21,920 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.967)
+2025-11-08 00:34:21,920 | ERROR | main_pipeline |   Error processing title 'Example news headline 5': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 00:34:21,920 | INFO | main_pipeline | [7/8] Processing: Example news headline 6
+2025-11-08 00:34:21,925 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.963)
+2025-11-08 00:34:21,925 | ERROR | main_pipeline |   Error processing title 'Example news headline 6': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 00:34:21,925 | INFO | main_pipeline | [8/8] Processing: Example news headline 7
+2025-11-08 00:34:21,930 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:34:21,930 | ERROR | main_pipeline |   Error processing title 'Example news headline 7': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 00:34:21,930 | WARNING | main_pipeline | Pipeline completed but no artworks were generated.
+2025-11-08 00:34:21,938 | INFO | modules.data_collector | Saved 8 posts to data/raw_reddit_data.json
+2025-11-08 00:34:21,938 | INFO | models.emotion_detector | Loading emotion model from models/fine_tuned_emotion_model on device cuda
+2025-11-08 00:34:22,068 | INFO | models.art_mapper_model | Initialized EmotionToArtMapper input_dim=28, output_dim=5
+2025-11-08 00:34:22,068 | INFO | modules.art_mapper | Using randomly initialized mapper (consider training it).
+2025-11-08 00:34:22,068 | INFO | main_pipeline | [0] Processing: Example news headline 0
+2025-11-08 00:38:08,218 | INFO | modules.data_collector | Saved 8 posts to data/raw_reddit_data.json
+2025-11-08 00:38:08,218 | INFO | main_pipeline | Initializing emotion detector...
+2025-11-08 00:38:08,247 | INFO | models.emotion_detector | Loading emotion model from models/fine_tuned_emotion_model on device cuda
+2025-11-08 00:38:08,539 | INFO | main_pipeline | Initializing art mapper...
+2025-11-08 00:38:08,539 | INFO | models.art_mapper_model | Initialized EmotionToArtMapper input_dim=28, output_dim=5
+2025-11-08 00:38:08,539 | INFO | modules.art_mapper | Using randomly initialized mapper (consider training it).
+2025-11-08 00:38:08,539 | INFO | main_pipeline | [1/8] Processing: Example news headline 0
+2025-11-08 00:38:08,680 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.974)
+2025-11-08 00:38:08,680 | ERROR | main_pipeline |   Error processing title 'Example news headline 0': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 00:38:08,680 | INFO | main_pipeline | [2/8] Processing: Example news headline 1
+2025-11-08 00:38:08,685 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.970)
+2025-11-08 00:38:08,685 | ERROR | main_pipeline |   Error processing title 'Example news headline 1': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 00:38:08,685 | INFO | main_pipeline | [3/8] Processing: Example news headline 2
+2025-11-08 00:38:08,689 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:38:08,689 | ERROR | main_pipeline |   Error processing title 'Example news headline 2': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 00:38:08,689 | INFO | main_pipeline | [4/8] Processing: Example news headline 3
+2025-11-08 00:38:08,693 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.966)
+2025-11-08 00:38:08,693 | ERROR | main_pipeline |   Error processing title 'Example news headline 3': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 00:38:08,693 | INFO | main_pipeline | [5/8] Processing: Example news headline 4
+2025-11-08 00:38:08,698 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:38:08,698 | ERROR | main_pipeline |   Error processing title 'Example news headline 4': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 00:38:08,698 | INFO | main_pipeline | [6/8] Processing: Example news headline 5
+2025-11-08 00:38:08,702 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.967)
+2025-11-08 00:38:08,702 | ERROR | main_pipeline |   Error processing title 'Example news headline 5': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 00:38:08,702 | INFO | main_pipeline | [7/8] Processing: Example news headline 6
+2025-11-08 00:38:08,707 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.963)
+2025-11-08 00:38:08,707 | ERROR | main_pipeline |   Error processing title 'Example news headline 6': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 00:38:08,707 | INFO | main_pipeline | [8/8] Processing: Example news headline 7
+2025-11-08 00:38:08,711 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:38:08,711 | ERROR | main_pipeline |   Error processing title 'Example news headline 7': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 00:38:08,711 | WARNING | main_pipeline | Pipeline completed but no artworks were generated.
+2025-11-08 00:39:04,244 | INFO | models.emotion_detector | Loading emotion model from models/fine_tuned_emotion_model on device cuda
+2025-11-08 00:44:13,741 | INFO | modules.data_collector | Saved 8 posts to data/raw_reddit_data.json
+2025-11-08 00:44:13,742 | INFO | main_pipeline | Initializing emotion detector...
+2025-11-08 00:44:13,768 | INFO | models.emotion_detector | Loading emotion model from models/fine_tuned_emotion_model on device cuda
+2025-11-08 00:44:14,048 | INFO | main_pipeline | Initializing art mapper...
+2025-11-08 00:44:14,049 | INFO | models.art_mapper_model | Initialized EmotionToArtMapper input_dim=28, output_dim=5
+2025-11-08 00:44:14,049 | INFO | modules.art_mapper | Using randomly initialized mapper (consider training it).
+2025-11-08 00:44:14,049 | INFO | main_pipeline | [1/8] Processing: Example news headline 0
+2025-11-08 00:44:14,190 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.974)
+2025-11-08 00:44:14,203 | INFO | main_pipeline |   Generating art: outputs/art_0.png
+2025-11-08 00:44:14,375 | INFO | modules.art_generator | Saved procedural art to outputs/art_0.png
+2025-11-08 00:44:14,375 | INFO | main_pipeline |   Completed artwork 0
+2025-11-08 00:44:14,375 | INFO | main_pipeline | [2/8] Processing: Example news headline 1
+2025-11-08 00:44:14,380 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.970)
+2025-11-08 00:44:14,380 | INFO | main_pipeline |   Generating art: outputs/art_1.png
+2025-11-08 00:44:14,546 | INFO | modules.art_generator | Saved procedural art to outputs/art_1.png
+2025-11-08 00:44:14,546 | INFO | main_pipeline |   Completed artwork 1
+2025-11-08 00:44:14,546 | INFO | main_pipeline | [3/8] Processing: Example news headline 2
+2025-11-08 00:44:14,551 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:44:14,551 | INFO | main_pipeline |   Generating art: outputs/art_2.png
+2025-11-08 00:44:14,716 | INFO | modules.art_generator | Saved procedural art to outputs/art_2.png
+2025-11-08 00:44:14,716 | INFO | main_pipeline |   Completed artwork 2
+2025-11-08 00:44:14,716 | INFO | main_pipeline | [4/8] Processing: Example news headline 3
+2025-11-08 00:44:14,721 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.966)
+2025-11-08 00:44:14,722 | INFO | main_pipeline |   Generating art: outputs/art_3.png
+2025-11-08 00:44:14,889 | INFO | modules.art_generator | Saved procedural art to outputs/art_3.png
+2025-11-08 00:44:14,889 | INFO | main_pipeline |   Completed artwork 3
+2025-11-08 00:44:14,889 | INFO | main_pipeline | [5/8] Processing: Example news headline 4
+2025-11-08 00:44:14,894 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:44:14,895 | INFO | main_pipeline |   Generating art: outputs/art_4.png
+2025-11-08 00:44:15,060 | INFO | modules.art_generator | Saved procedural art to outputs/art_4.png
+2025-11-08 00:44:15,061 | INFO | main_pipeline |   Completed artwork 4
+2025-11-08 00:44:15,061 | INFO | main_pipeline | [6/8] Processing: Example news headline 5
+2025-11-08 00:44:15,066 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.967)
+2025-11-08 00:44:15,066 | INFO | main_pipeline |   Generating art: outputs/art_5.png
+2025-11-08 00:44:15,230 | INFO | modules.art_generator | Saved procedural art to outputs/art_5.png
+2025-11-08 00:44:15,230 | INFO | main_pipeline |   Completed artwork 5
+2025-11-08 00:44:15,230 | INFO | main_pipeline | [7/8] Processing: Example news headline 6
+2025-11-08 00:44:15,235 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.963)
+2025-11-08 00:44:15,235 | INFO | main_pipeline |   Generating art: outputs/art_6.png
+2025-11-08 00:44:15,398 | INFO | modules.art_generator | Saved procedural art to outputs/art_6.png
+2025-11-08 00:44:15,398 | INFO | main_pipeline |   Completed artwork 6
+2025-11-08 00:44:15,398 | INFO | main_pipeline | [8/8] Processing: Example news headline 7
+2025-11-08 00:44:15,403 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:44:15,404 | INFO | main_pipeline |   Generating art: outputs/art_7.png
+2025-11-08 00:44:15,568 | INFO | modules.art_generator | Saved procedural art to outputs/art_7.png
+2025-11-08 00:44:15,568 | INFO | main_pipeline |   Completed artwork 7
+2025-11-08 00:44:15,569 | INFO | main_pipeline | Pipeline completed. Generated 16 artworks.
+2025-11-08 00:44:15,569 | INFO | main_pipeline | Metadata saved to: data/generated_metadata.json
+2025-11-08 00:44:58,834 | INFO | modules.data_collector | Saved 8 posts to data/raw_reddit_data.json
+2025-11-08 00:44:58,835 | INFO | main_pipeline | Initializing emotion detector...
+2025-11-08 00:44:58,861 | INFO | models.emotion_detector | Loading emotion model from models/fine_tuned_emotion_model on device cuda
+2025-11-08 00:44:59,144 | INFO | main_pipeline | Initializing art mapper...
+2025-11-08 00:44:59,145 | INFO | models.art_mapper_model | Initialized EmotionToArtMapper input_dim=28, output_dim=5
+2025-11-08 00:44:59,145 | INFO | modules.art_mapper | Using randomly initialized mapper (consider training it).
+2025-11-08 00:44:59,145 | INFO | main_pipeline | [1/8] Processing: Example news headline 0
+2025-11-08 00:44:59,289 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.974)
+2025-11-08 00:44:59,301 | INFO | main_pipeline |   Generating art: outputs/art_0.png
+2025-11-08 00:44:59,474 | INFO | modules.art_generator | Saved procedural art to outputs/art_0.png
+2025-11-08 00:44:59,474 | INFO | main_pipeline |   Completed artwork 0
+2025-11-08 00:44:59,474 | INFO | main_pipeline | [2/8] Processing: Example news headline 1
+2025-11-08 00:44:59,479 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.970)
+2025-11-08 00:44:59,479 | INFO | main_pipeline |   Generating art: outputs/art_1.png
+2025-11-08 00:44:59,643 | INFO | modules.art_generator | Saved procedural art to outputs/art_1.png
+2025-11-08 00:44:59,644 | INFO | main_pipeline |   Completed artwork 1
+2025-11-08 00:44:59,644 | INFO | main_pipeline | [3/8] Processing: Example news headline 2
+2025-11-08 00:44:59,649 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:44:59,649 | INFO | main_pipeline |   Generating art: outputs/art_2.png
+2025-11-08 00:44:59,813 | INFO | modules.art_generator | Saved procedural art to outputs/art_2.png
+2025-11-08 00:44:59,813 | INFO | main_pipeline |   Completed artwork 2
+2025-11-08 00:44:59,813 | INFO | main_pipeline | [4/8] Processing: Example news headline 3
+2025-11-08 00:44:59,818 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.966)
+2025-11-08 00:44:59,818 | INFO | main_pipeline |   Generating art: outputs/art_3.png
+2025-11-08 00:44:59,981 | INFO | modules.art_generator | Saved procedural art to outputs/art_3.png
+2025-11-08 00:44:59,981 | INFO | main_pipeline |   Completed artwork 3
+2025-11-08 00:44:59,981 | INFO | main_pipeline | [5/8] Processing: Example news headline 4
+2025-11-08 00:44:59,986 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:44:59,986 | INFO | main_pipeline |   Generating art: outputs/art_4.png
+2025-11-08 00:45:00,155 | INFO | modules.art_generator | Saved procedural art to outputs/art_4.png
+2025-11-08 00:45:00,156 | INFO | main_pipeline |   Completed artwork 4
+2025-11-08 00:45:00,156 | INFO | main_pipeline | [6/8] Processing: Example news headline 5
+2025-11-08 00:45:00,161 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.967)
+2025-11-08 00:45:00,161 | INFO | main_pipeline |   Generating art: outputs/art_5.png
+2025-11-08 00:45:00,329 | INFO | modules.art_generator | Saved procedural art to outputs/art_5.png
+2025-11-08 00:45:00,329 | INFO | main_pipeline |   Completed artwork 5
+2025-11-08 00:45:00,329 | INFO | main_pipeline | [7/8] Processing: Example news headline 6
+2025-11-08 00:45:00,334 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.963)
+2025-11-08 00:45:00,335 | INFO | main_pipeline |   Generating art: outputs/art_6.png
+2025-11-08 00:45:00,502 | INFO | modules.art_generator | Saved procedural art to outputs/art_6.png
+2025-11-08 00:45:00,502 | INFO | main_pipeline |   Completed artwork 6
+2025-11-08 00:45:00,502 | INFO | main_pipeline | [8/8] Processing: Example news headline 7
+2025-11-08 00:45:00,507 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:45:00,507 | INFO | main_pipeline |   Generating art: outputs/art_7.png
+2025-11-08 00:45:00,670 | INFO | modules.art_generator | Saved procedural art to outputs/art_7.png
+2025-11-08 00:45:00,670 | INFO | main_pipeline |   Completed artwork 7
+2025-11-08 00:45:00,671 | INFO | main_pipeline | Pipeline completed. Generated 24 artworks.
+2025-11-08 00:45:00,671 | INFO | main_pipeline | Metadata saved to: data/generated_metadata.json
+2025-11-08 00:47:29,297 | INFO | models.emotion_detector | Loading emotion model from models/fine_tuned_emotion_model on device cuda
+2025-11-08 00:48:59,489 | INFO | modules.data_collector | Saved 8 posts to data/raw_reddit_data.json
+2025-11-08 00:48:59,489 | INFO | main_pipeline | Initializing emotion detector...
+2025-11-08 00:48:59,518 | INFO | models.emotion_detector | Loading emotion model from models/fine_tuned_emotion_model/checkpoint-8142 on device cuda
+2025-11-08 00:49:00,124 | INFO | main_pipeline | Initializing art mapper...
+2025-11-08 00:49:00,124 | INFO | models.art_mapper_model | Initialized EmotionToArtMapper input_dim=28, output_dim=5
+2025-11-08 00:49:00,125 | INFO | modules.art_mapper | Using randomly initialized mapper (consider training it).
+2025-11-08 00:49:00,125 | INFO | main_pipeline | [1/8] Processing: Example news headline 0
+2025-11-08 00:49:00,261 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.974)
+2025-11-08 00:49:00,272 | INFO | main_pipeline |   Generating art: outputs/art_0.png
+2025-11-08 00:49:00,443 | INFO | modules.art_generator | Saved procedural art to outputs/art_0.png
+2025-11-08 00:49:00,443 | INFO | main_pipeline |   Completed artwork 0
+2025-11-08 00:49:00,443 | INFO | main_pipeline | [2/8] Processing: Example news headline 1
+2025-11-08 00:49:00,448 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.970)
+2025-11-08 00:49:00,449 | INFO | main_pipeline |   Generating art: outputs/art_1.png
+2025-11-08 00:49:00,614 | INFO | modules.art_generator | Saved procedural art to outputs/art_1.png
+2025-11-08 00:49:00,614 | INFO | main_pipeline |   Completed artwork 1
+2025-11-08 00:49:00,614 | INFO | main_pipeline | [3/8] Processing: Example news headline 2
+2025-11-08 00:49:00,619 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:49:00,619 | INFO | main_pipeline |   Generating art: outputs/art_2.png
+2025-11-08 00:49:00,782 | INFO | modules.art_generator | Saved procedural art to outputs/art_2.png
+2025-11-08 00:49:00,782 | INFO | main_pipeline |   Completed artwork 2
+2025-11-08 00:49:00,782 | INFO | main_pipeline | [4/8] Processing: Example news headline 3
+2025-11-08 00:49:00,787 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.966)
+2025-11-08 00:49:00,787 | INFO | main_pipeline |   Generating art: outputs/art_3.png
+2025-11-08 00:49:00,949 | INFO | modules.art_generator | Saved procedural art to outputs/art_3.png
+2025-11-08 00:49:00,949 | INFO | main_pipeline |   Completed artwork 3
+2025-11-08 00:49:00,949 | INFO | main_pipeline | [5/8] Processing: Example news headline 4
+2025-11-08 00:49:00,954 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:49:00,954 | INFO | main_pipeline |   Generating art: outputs/art_4.png
+2025-11-08 00:49:01,117 | INFO | modules.art_generator | Saved procedural art to outputs/art_4.png
+2025-11-08 00:49:01,117 | INFO | main_pipeline |   Completed artwork 4
+2025-11-08 00:49:01,117 | INFO | main_pipeline | [6/8] Processing: Example news headline 5
+2025-11-08 00:49:01,122 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.967)
+2025-11-08 00:49:01,123 | INFO | main_pipeline |   Generating art: outputs/art_5.png
+2025-11-08 00:49:01,285 | INFO | modules.art_generator | Saved procedural art to outputs/art_5.png
+2025-11-08 00:49:01,285 | INFO | main_pipeline |   Completed artwork 5
+2025-11-08 00:49:01,285 | INFO | main_pipeline | [7/8] Processing: Example news headline 6
+2025-11-08 00:49:01,290 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.963)
+2025-11-08 00:49:01,291 | INFO | main_pipeline |   Generating art: outputs/art_6.png
+2025-11-08 00:49:01,453 | INFO | modules.art_generator | Saved procedural art to outputs/art_6.png
+2025-11-08 00:49:01,453 | INFO | main_pipeline |   Completed artwork 6
+2025-11-08 00:49:01,453 | INFO | main_pipeline | [8/8] Processing: Example news headline 7
+2025-11-08 00:49:01,458 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:49:01,458 | INFO | main_pipeline |   Generating art: outputs/art_7.png
+2025-11-08 00:49:01,621 | INFO | modules.art_generator | Saved procedural art to outputs/art_7.png
+2025-11-08 00:49:01,621 | INFO | main_pipeline |   Completed artwork 7
+2025-11-08 00:49:01,622 | INFO | main_pipeline | Pipeline completed. Generated 32 artworks.
+2025-11-08 00:49:01,622 | INFO | main_pipeline | Metadata saved to: data/generated_metadata.json
+2025-11-08 00:49:17,441 | INFO | modules.data_collector | Saved 8 posts to data/raw_reddit_data.json
+2025-11-08 00:49:17,442 | INFO | main_pipeline | Initializing emotion detector...
+2025-11-08 00:49:17,470 | INFO | models.emotion_detector | Loading emotion model from models/fine_tuned_emotion_model/checkpoint-8142 on device cuda
+2025-11-08 00:49:17,765 | INFO | main_pipeline | Initializing art mapper...
+2025-11-08 00:49:17,766 | INFO | models.art_mapper_model | Initialized EmotionToArtMapper input_dim=28, output_dim=5
+2025-11-08 00:49:17,766 | INFO | modules.art_mapper | Using randomly initialized mapper (consider training it).
+2025-11-08 00:49:17,766 | INFO | main_pipeline | [1/8] Processing: Example news headline 0
+2025-11-08 00:49:17,902 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.974)
+2025-11-08 00:49:17,913 | INFO | main_pipeline |   Generating art: outputs/art_0.png
+2025-11-08 00:49:18,088 | INFO | modules.art_generator | Saved procedural art to outputs/art_0.png
+2025-11-08 00:49:18,088 | INFO | main_pipeline |   Completed artwork 0
+2025-11-08 00:49:18,088 | INFO | main_pipeline | [2/8] Processing: Example news headline 1
+2025-11-08 00:49:18,093 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.970)
+2025-11-08 00:49:18,094 | INFO | main_pipeline |   Generating art: outputs/art_1.png
+2025-11-08 00:49:18,259 | INFO | modules.art_generator | Saved procedural art to outputs/art_1.png
+2025-11-08 00:49:18,259 | INFO | main_pipeline |   Completed artwork 1
+2025-11-08 00:49:18,259 | INFO | main_pipeline | [3/8] Processing: Example news headline 2
+2025-11-08 00:49:18,264 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:49:18,264 | INFO | main_pipeline |   Generating art: outputs/art_2.png
+2025-11-08 00:49:18,429 | INFO | modules.art_generator | Saved procedural art to outputs/art_2.png
+2025-11-08 00:49:18,429 | INFO | main_pipeline |   Completed artwork 2
+2025-11-08 00:49:18,429 | INFO | main_pipeline | [4/8] Processing: Example news headline 3
+2025-11-08 00:49:18,434 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.966)
+2025-11-08 00:49:18,434 | INFO | main_pipeline |   Generating art: outputs/art_3.png
+2025-11-08 00:49:18,608 | INFO | modules.art_generator | Saved procedural art to outputs/art_3.png
+2025-11-08 00:49:18,608 | INFO | main_pipeline |   Completed artwork 3
+2025-11-08 00:49:18,608 | INFO | main_pipeline | [5/8] Processing: Example news headline 4
+2025-11-08 00:49:18,613 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:49:18,614 | INFO | main_pipeline |   Generating art: outputs/art_4.png
+2025-11-08 00:49:18,778 | INFO | modules.art_generator | Saved procedural art to outputs/art_4.png
+2025-11-08 00:49:18,778 | INFO | main_pipeline |   Completed artwork 4
+2025-11-08 00:49:18,778 | INFO | main_pipeline | [6/8] Processing: Example news headline 5
+2025-11-08 00:49:18,783 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.967)
+2025-11-08 00:49:18,783 | INFO | main_pipeline |   Generating art: outputs/art_5.png
+2025-11-08 00:49:18,950 | INFO | modules.art_generator | Saved procedural art to outputs/art_5.png
+2025-11-08 00:49:18,951 | INFO | main_pipeline |   Completed artwork 5
+2025-11-08 00:49:18,951 | INFO | main_pipeline | [7/8] Processing: Example news headline 6
+2025-11-08 00:49:18,956 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.963)
+2025-11-08 00:49:18,956 | INFO | main_pipeline |   Generating art: outputs/art_6.png
+2025-11-08 00:49:19,120 | INFO | modules.art_generator | Saved procedural art to outputs/art_6.png
+2025-11-08 00:49:19,120 | INFO | main_pipeline |   Completed artwork 6
+2025-11-08 00:49:19,120 | INFO | main_pipeline | [8/8] Processing: Example news headline 7
+2025-11-08 00:49:19,125 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:49:19,125 | INFO | main_pipeline |   Generating art: outputs/art_7.png
+2025-11-08 00:49:19,288 | INFO | modules.art_generator | Saved procedural art to outputs/art_7.png
+2025-11-08 00:49:19,288 | INFO | main_pipeline |   Completed artwork 7
+2025-11-08 00:49:19,289 | INFO | main_pipeline | Pipeline completed. Generated 40 artworks.
+2025-11-08 00:49:19,289 | INFO | main_pipeline | Metadata saved to: data/generated_metadata.json
+2025-11-08 00:53:34,307 | INFO | modules.data_collector | Saved 8 posts to data/raw_reddit_data.json
+2025-11-08 00:53:34,307 | INFO | main_pipeline | Initializing emotion detector...
+2025-11-08 00:53:34,308 | WARNING | models.emotion_detector | No checkpoints found inside models/fine_tuned_emotion_model/checkpoint-8142. Using folder directly.
+2025-11-08 00:53:34,347 | INFO | models.emotion_detector | Loading emotion model from models/fine_tuned_emotion_model/checkpoint-8142 on device cuda
+2025-11-08 00:53:34,638 | INFO | main_pipeline | Initializing art mapper...
+2025-11-08 00:53:34,639 | INFO | models.art_mapper_model | Initialized EmotionToArtMapper input_dim=28, output_dim=5
+2025-11-08 00:53:34,639 | INFO | modules.art_mapper | Using randomly initialized mapper (consider training it).
+2025-11-08 00:53:34,639 | INFO | main_pipeline | [1/8] Processing: Example news headline 0
+2025-11-08 00:53:34,774 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.974)
+2025-11-08 00:53:34,785 | INFO | main_pipeline |   Generating art: outputs/art_0.png
+2025-11-08 00:53:34,955 | INFO | modules.art_generator | Saved procedural art to outputs/art_0.png
+2025-11-08 00:53:34,955 | INFO | main_pipeline |   Completed artwork 0
+2025-11-08 00:53:34,955 | INFO | main_pipeline | [2/8] Processing: Example news headline 1
+2025-11-08 00:53:34,960 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.970)
+2025-11-08 00:53:34,961 | INFO | main_pipeline |   Generating art: outputs/art_1.png
+2025-11-08 00:53:35,125 | INFO | modules.art_generator | Saved procedural art to outputs/art_1.png
+2025-11-08 00:53:35,125 | INFO | main_pipeline |   Completed artwork 1
+2025-11-08 00:53:35,125 | INFO | main_pipeline | [3/8] Processing: Example news headline 2
+2025-11-08 00:53:35,130 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:53:35,130 | INFO | main_pipeline |   Generating art: outputs/art_2.png
+2025-11-08 00:53:35,294 | INFO | modules.art_generator | Saved procedural art to outputs/art_2.png
+2025-11-08 00:53:35,295 | INFO | main_pipeline |   Completed artwork 2
+2025-11-08 00:53:35,295 | INFO | main_pipeline | [4/8] Processing: Example news headline 3
+2025-11-08 00:53:35,300 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.966)
+2025-11-08 00:53:35,300 | INFO | main_pipeline |   Generating art: outputs/art_3.png
+2025-11-08 00:53:35,462 | INFO | modules.art_generator | Saved procedural art to outputs/art_3.png
+2025-11-08 00:53:35,462 | INFO | main_pipeline |   Completed artwork 3
+2025-11-08 00:53:35,462 | INFO | main_pipeline | [5/8] Processing: Example news headline 4
+2025-11-08 00:53:35,467 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:53:35,467 | INFO | main_pipeline |   Generating art: outputs/art_4.png
+2025-11-08 00:53:35,632 | INFO | modules.art_generator | Saved procedural art to outputs/art_4.png
+2025-11-08 00:53:35,632 | INFO | main_pipeline |   Completed artwork 4
+2025-11-08 00:53:35,632 | INFO | main_pipeline | [6/8] Processing: Example news headline 5
+2025-11-08 00:53:35,637 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.967)
+2025-11-08 00:53:35,637 | INFO | main_pipeline |   Generating art: outputs/art_5.png
+2025-11-08 00:53:35,802 | INFO | modules.art_generator | Saved procedural art to outputs/art_5.png
+2025-11-08 00:53:35,803 | INFO | main_pipeline |   Completed artwork 5
+2025-11-08 00:53:35,803 | INFO | main_pipeline | [7/8] Processing: Example news headline 6
+2025-11-08 00:53:35,808 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.963)
+2025-11-08 00:53:35,808 | INFO | main_pipeline |   Generating art: outputs/art_6.png
+2025-11-08 00:53:35,970 | INFO | modules.art_generator | Saved procedural art to outputs/art_6.png
+2025-11-08 00:53:35,970 | INFO | main_pipeline |   Completed artwork 6
+2025-11-08 00:53:35,970 | INFO | main_pipeline | [8/8] Processing: Example news headline 7
+2025-11-08 00:53:35,975 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:53:35,975 | INFO | main_pipeline |   Generating art: outputs/art_7.png
+2025-11-08 00:53:36,139 | INFO | modules.art_generator | Saved procedural art to outputs/art_7.png
+2025-11-08 00:53:36,139 | INFO | main_pipeline |   Completed artwork 7
+2025-11-08 00:53:36,140 | INFO | main_pipeline | Pipeline completed. Generated 48 artworks.
+2025-11-08 00:53:36,140 | INFO | main_pipeline | Metadata saved to: data/generated_metadata.json
+2025-11-08 00:56:08,620 | INFO | modules.data_collector | Saved 8 posts to data/raw_reddit_data.json
+2025-11-08 00:56:08,621 | INFO | main_pipeline | Initializing emotion detector...
+2025-11-08 00:56:08,621 | WARNING | models.emotion_detector | No checkpoints found inside models/fine_tuned_emotion_model/checkpoint-8142. Using folder directly.
+2025-11-08 00:56:08,648 | INFO | models.emotion_detector | Loading emotion model from models/fine_tuned_emotion_model/checkpoint-8142 on device cuda
+2025-11-08 00:56:08,934 | INFO | main_pipeline | Initializing art mapper...
+2025-11-08 00:56:08,934 | INFO | models.art_mapper_model | Initialized EmotionToArtMapper input_dim=28, output_dim=5
+2025-11-08 00:56:08,934 | INFO | modules.art_mapper | Using randomly initialized mapper (consider training it).
+2025-11-08 00:56:08,934 | INFO | main_pipeline | [1/8] Processing: Example news headline 0
+2025-11-08 00:56:09,075 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.974)
+2025-11-08 00:56:09,087 | INFO | main_pipeline |   Generating art: outputs/art_0.png
+2025-11-08 00:56:09,254 | INFO | modules.art_generator | Saved procedural art to outputs/art_0.png
+2025-11-08 00:56:09,254 | INFO | main_pipeline |   Completed artwork 0
+2025-11-08 00:56:09,254 | INFO | main_pipeline | [2/8] Processing: Example news headline 1
+2025-11-08 00:56:09,259 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.970)
+2025-11-08 00:56:09,259 | INFO | main_pipeline |   Generating art: outputs/art_1.png
+2025-11-08 00:56:09,421 | INFO | modules.art_generator | Saved procedural art to outputs/art_1.png
+2025-11-08 00:56:09,421 | INFO | main_pipeline |   Completed artwork 1
+2025-11-08 00:56:09,421 | INFO | main_pipeline | [3/8] Processing: Example news headline 2
+2025-11-08 00:56:09,426 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:56:09,426 | INFO | main_pipeline |   Generating art: outputs/art_2.png
+2025-11-08 00:56:09,587 | INFO | modules.art_generator | Saved procedural art to outputs/art_2.png
+2025-11-08 00:56:09,587 | INFO | main_pipeline |   Completed artwork 2
+2025-11-08 00:56:09,587 | INFO | main_pipeline | [4/8] Processing: Example news headline 3
+2025-11-08 00:56:09,592 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.966)
+2025-11-08 00:56:09,592 | INFO | main_pipeline |   Generating art: outputs/art_3.png
+2025-11-08 00:56:09,753 | INFO | modules.art_generator | Saved procedural art to outputs/art_3.png
+2025-11-08 00:56:09,754 | INFO | main_pipeline |   Completed artwork 3
+2025-11-08 00:56:09,754 | INFO | main_pipeline | [5/8] Processing: Example news headline 4
+2025-11-08 00:56:09,759 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:56:09,759 | INFO | main_pipeline |   Generating art: outputs/art_4.png
+2025-11-08 00:56:09,920 | INFO | modules.art_generator | Saved procedural art to outputs/art_4.png
+2025-11-08 00:56:09,921 | INFO | main_pipeline |   Completed artwork 4
+2025-11-08 00:56:09,921 | INFO | main_pipeline | [6/8] Processing: Example news headline 5
+2025-11-08 00:56:09,926 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.967)
+2025-11-08 00:56:09,926 | INFO | main_pipeline |   Generating art: outputs/art_5.png
+2025-11-08 00:56:10,087 | INFO | modules.art_generator | Saved procedural art to outputs/art_5.png
+2025-11-08 00:56:10,088 | INFO | main_pipeline |   Completed artwork 5
+2025-11-08 00:56:10,088 | INFO | main_pipeline | [7/8] Processing: Example news headline 6
+2025-11-08 00:56:10,093 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.963)
+2025-11-08 00:56:10,093 | INFO | main_pipeline |   Generating art: outputs/art_6.png
+2025-11-08 00:56:10,257 | INFO | modules.art_generator | Saved procedural art to outputs/art_6.png
+2025-11-08 00:56:10,257 | INFO | main_pipeline |   Completed artwork 6
+2025-11-08 00:56:10,257 | INFO | main_pipeline | [8/8] Processing: Example news headline 7
+2025-11-08 00:56:10,262 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:56:10,262 | INFO | main_pipeline |   Generating art: outputs/art_7.png
+2025-11-08 00:56:10,425 | INFO | modules.art_generator | Saved procedural art to outputs/art_7.png
+2025-11-08 00:56:10,425 | INFO | main_pipeline |   Completed artwork 7
+2025-11-08 00:56:10,426 | INFO | main_pipeline | Pipeline completed. Generated 56 artworks.
+2025-11-08 00:56:10,426 | INFO | main_pipeline | Metadata saved to: data/generated_metadata.json
+2025-11-08 00:57:00,387 | INFO | modules.data_collector | Saved 8 posts to data/raw_reddit_data.json
+2025-11-08 00:57:00,388 | INFO | main_pipeline | Initializing emotion detector...
+2025-11-08 00:57:00,388 | WARNING | models.emotion_detector | No checkpoints found inside models/fine_tuned_emotion_model/checkpoint-8142. Using folder directly.
+2025-11-08 00:57:00,414 | INFO | models.emotion_detector | Loading emotion model from models/fine_tuned_emotion_model/checkpoint-8142 on device cuda
+2025-11-08 00:57:00,691 | INFO | main_pipeline | Initializing art mapper...
+2025-11-08 00:57:00,692 | INFO | models.art_mapper_model | Initialized EmotionToArtMapper input_dim=28, output_dim=5
+2025-11-08 00:57:00,692 | INFO | modules.art_mapper | Using randomly initialized mapper (consider training it).
+2025-11-08 00:57:00,692 | INFO | main_pipeline | [1/8] Processing: Example news headline 0
+2025-11-08 00:57:00,827 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.974)
+2025-11-08 00:57:00,839 | INFO | main_pipeline |   Generating art: outputs/art_0.png
+2025-11-08 00:57:01,006 | INFO | modules.art_generator | Saved procedural art to outputs/art_0.png
+2025-11-08 00:57:01,006 | INFO | main_pipeline |   Completed artwork 0
+2025-11-08 00:57:01,006 | INFO | main_pipeline | [2/8] Processing: Example news headline 1
+2025-11-08 00:57:01,011 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.970)
+2025-11-08 00:57:01,011 | INFO | main_pipeline |   Generating art: outputs/art_1.png
+2025-11-08 00:57:01,174 | INFO | modules.art_generator | Saved procedural art to outputs/art_1.png
+2025-11-08 00:57:01,174 | INFO | main_pipeline |   Completed artwork 1
+2025-11-08 00:57:01,174 | INFO | main_pipeline | [3/8] Processing: Example news headline 2
+2025-11-08 00:57:01,179 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:57:01,179 | INFO | main_pipeline |   Generating art: outputs/art_2.png
+2025-11-08 00:57:01,339 | INFO | modules.art_generator | Saved procedural art to outputs/art_2.png
+2025-11-08 00:57:01,339 | INFO | main_pipeline |   Completed artwork 2
+2025-11-08 00:57:01,339 | INFO | main_pipeline | [4/8] Processing: Example news headline 3
+2025-11-08 00:57:01,344 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.966)
+2025-11-08 00:57:01,345 | INFO | main_pipeline |   Generating art: outputs/art_3.png
+2025-11-08 00:57:01,506 | INFO | modules.art_generator | Saved procedural art to outputs/art_3.png
+2025-11-08 00:57:01,506 | INFO | main_pipeline |   Completed artwork 3
+2025-11-08 00:57:01,506 | INFO | main_pipeline | [5/8] Processing: Example news headline 4
+2025-11-08 00:57:01,511 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:57:01,512 | INFO | main_pipeline |   Generating art: outputs/art_4.png
+2025-11-08 00:57:01,671 | INFO | modules.art_generator | Saved procedural art to outputs/art_4.png
+2025-11-08 00:57:01,671 | INFO | main_pipeline |   Completed artwork 4
+2025-11-08 00:57:01,671 | INFO | main_pipeline | [6/8] Processing: Example news headline 5
+2025-11-08 00:57:01,676 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.967)
+2025-11-08 00:57:01,677 | INFO | main_pipeline |   Generating art: outputs/art_5.png
+2025-11-08 00:57:01,837 | INFO | modules.art_generator | Saved procedural art to outputs/art_5.png
+2025-11-08 00:57:01,837 | INFO | main_pipeline |   Completed artwork 5
+2025-11-08 00:57:01,837 | INFO | main_pipeline | [7/8] Processing: Example news headline 6
+2025-11-08 00:57:01,842 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.963)
+2025-11-08 00:57:01,842 | INFO | main_pipeline |   Generating art: outputs/art_6.png
+2025-11-08 00:57:02,001 | INFO | modules.art_generator | Saved procedural art to outputs/art_6.png
+2025-11-08 00:57:02,001 | INFO | main_pipeline |   Completed artwork 6
+2025-11-08 00:57:02,001 | INFO | main_pipeline | [8/8] Processing: Example news headline 7
+2025-11-08 00:57:02,006 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.969)
+2025-11-08 00:57:02,007 | INFO | main_pipeline |   Generating art: outputs/art_7.png
+2025-11-08 00:57:02,167 | INFO | modules.art_generator | Saved procedural art to outputs/art_7.png
+2025-11-08 00:57:02,167 | INFO | main_pipeline |   Completed artwork 7
+2025-11-08 00:57:02,169 | INFO | main_pipeline | Pipeline completed. Generated 64 artworks.
+2025-11-08 00:57:02,169 | INFO | main_pipeline | Metadata saved to: data/generated_metadata.json
+2025-11-08 00:59:13,541 | INFO | modules.data_collector | Saved 8 posts to data/raw_reddit_data.json
+2025-11-08 00:59:13,542 | INFO | main_pipeline | Initializing emotion detector...
+2025-11-08 00:59:13,542 | WARNING | models.emotion_detector | No checkpoints found inside models/fine_tuned_emotion_model/checkpoint-8142. Using folder directly.
+2025-11-08 00:59:13,568 | INFO | models.emotion_detector | Loading emotion model from models/fine_tuned_emotion_model/checkpoint-8142 on device cuda
+2025-11-08 00:59:13,849 | INFO | main_pipeline | Initializing art mapper...
+2025-11-08 00:59:13,849 | INFO | models.art_mapper_model | Initialized EmotionToArtMapper input_dim=28, output_dim=5
+2025-11-08 00:59:13,849 | INFO | modules.art_mapper | Using randomly initialized mapper (consider training it).
+2025-11-08 00:59:13,849 | INFO | main_pipeline | [1/8] Processing: The young scientist received global admiration for her groundbreaking climate research.
+2025-11-08 00:59:13,981 | INFO | main_pipeline |   Detected emotion: admiration (label: 0, confidence: 0.956)
+2025-11-08 00:59:13,992 | INFO | main_pipeline |   Generating art: outputs/art_0.png
+2025-11-08 00:59:14,157 | INFO | modules.art_generator | Saved procedural art to outputs/art_0.png
+2025-11-08 00:59:14,158 | INFO | main_pipeline |   Completed artwork 0
+2025-11-08 00:59:14,158 | INFO | main_pipeline | [2/8] Processing: This dog hilariously interrupted a live weather report by stealing the reporter’s mic.
+2025-11-08 00:59:14,164 | INFO | main_pipeline |   Detected emotion: amusement (label: 1, confidence: 0.903)
+2025-11-08 00:59:14,164 | INFO | main_pipeline |   Generating art: outputs/art_1.png
+2025-11-08 00:59:14,326 | INFO | modules.art_generator | Saved procedural art to outputs/art_1.png
+2025-11-08 00:59:14,326 | INFO | main_pipeline |   Completed artwork 1
+2025-11-08 00:59:14,326 | INFO | main_pipeline | [3/8] Processing: Citizens express anger over government corruption scandal.
+2025-11-08 00:59:14,331 | INFO | main_pipeline |   Detected emotion: anger (label: 2, confidence: 0.697)
+2025-11-08 00:59:14,332 | INFO | main_pipeline |   Generating art: outputs/art_2.png
+2025-11-08 00:59:14,496 | INFO | modules.art_generator | Saved procedural art to outputs/art_2.png
+2025-11-08 00:59:14,496 | INFO | main_pipeline |   Completed artwork 2
+2025-11-08 00:59:14,496 | INFO | main_pipeline | [4/8] Processing: Users show annoyance after new phone update breaks key features.
+2025-11-08 00:59:14,501 | INFO | main_pipeline |   Detected emotion: annoyance (label: 3, confidence: 0.593)
+2025-11-08 00:59:14,501 | INFO | main_pipeline |   Generating art: outputs/art_3.png
+2025-11-08 00:59:14,664 | INFO | modules.art_generator | Saved procedural art to outputs/art_3.png
+2025-11-08 00:59:14,664 | INFO | main_pipeline |   Completed artwork 3
+2025-11-08 00:59:14,664 | INFO | main_pipeline | [5/8] Processing: Public approval rises for new renewable energy policies.
+2025-11-08 00:59:14,669 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.729)
+2025-11-08 00:59:14,669 | INFO | main_pipeline |   Generating art: outputs/art_4.png
+2025-11-08 00:59:14,833 | INFO | modules.art_generator | Saved procedural art to outputs/art_4.png
+2025-11-08 00:59:14,833 | INFO | main_pipeline |   Completed artwork 4
+2025-11-08 00:59:14,833 | INFO | main_pipeline | [6/8] Processing: Community shows caring spirit helping flood victims rebuild homes.
+2025-11-08 00:59:14,839 | INFO | main_pipeline |   Detected emotion: admiration (label: 0, confidence: 0.404)
+2025-11-08 00:59:14,839 | INFO | main_pipeline |   Generating art: outputs/art_5.png
+2025-11-08 00:59:15,001 | INFO | modules.art_generator | Saved procedural art to outputs/art_5.png
+2025-11-08 00:59:15,001 | INFO | main_pipeline |   Completed artwork 5
+2025-11-08 00:59:15,001 | INFO | main_pipeline | [7/8] Processing: People express confusion over sudden changes in social media algorithms.
+2025-11-08 00:59:15,006 | INFO | main_pipeline |   Detected emotion: confusion (label: 6, confidence: 0.880)
+2025-11-08 00:59:15,006 | INFO | main_pipeline |   Generating art: outputs/art_6.png
+2025-11-08 00:59:15,168 | INFO | modules.art_generator | Saved procedural art to outputs/art_6.png
+2025-11-08 00:59:15,169 | INFO | main_pipeline |   Completed artwork 6
+2025-11-08 00:59:15,169 | INFO | main_pipeline | [8/8] Processing: Astronomers spark curiosity after detecting a mysterious radio signal from deep space.
+2025-11-08 00:59:15,175 | INFO | main_pipeline |   Detected emotion: curiosity (label: 7, confidence: 0.516)
+2025-11-08 00:59:15,176 | INFO | main_pipeline |   Generating art: outputs/art_7.png
+2025-11-08 00:59:15,337 | INFO | modules.art_generator | Saved procedural art to outputs/art_7.png
+2025-11-08 00:59:15,337 | INFO | main_pipeline |   Completed artwork 7
+2025-11-08 00:59:15,339 | INFO | main_pipeline | Pipeline completed. Generated 72 artworks.
+2025-11-08 00:59:15,339 | INFO | main_pipeline | Metadata saved to: data/generated_metadata.json
+2025-11-08 01:00:03,879 | INFO | models.emotion_detector | Found checkpoints: ['models/fine_tuned_emotion_model/checkpoint-5428', 'models/fine_tuned_emotion_model/checkpoint-8142']. Using latest: models/fine_tuned_emotion_model/checkpoint-8142
+2025-11-08 01:00:03,905 | INFO | models.emotion_detector | Loading emotion model from models/fine_tuned_emotion_model/checkpoint-8142 on device cuda
+2025-11-08 01:01:01,195 | INFO | modules.data_collector | Saved 8 posts to data/raw_reddit_data.json
+2025-11-08 01:01:01,196 | INFO | main_pipeline | Initializing emotion detector...
+2025-11-08 01:01:01,196 | WARNING | models.emotion_detector | No checkpoints found inside models/fine_tuned_emotion_model/checkpoint-8142. Using folder directly.
+2025-11-08 01:01:01,222 | INFO | models.emotion_detector | Loading emotion model from models/fine_tuned_emotion_model/checkpoint-8142 on device cuda
+2025-11-08 01:01:01,512 | INFO | main_pipeline | Initializing art mapper...
+2025-11-08 01:01:01,513 | INFO | models.art_mapper_model | Initialized EmotionToArtMapper input_dim=28, output_dim=5
+2025-11-08 01:01:01,513 | INFO | modules.art_mapper | Using randomly initialized mapper (consider training it).
+2025-11-08 01:01:01,513 | INFO | main_pipeline | [1/8] Processing: The young scientist received global admiration for her groundbreaking climate research.
+2025-11-08 01:01:01,665 | INFO | main_pipeline |   Detected emotion: admiration (label: 0, confidence: 0.956)
+2025-11-08 01:01:01,678 | INFO | main_pipeline |   Generating art: outputs/art_0.png
+2025-11-08 01:01:01,868 | INFO | modules.art_generator | Saved procedural art to outputs/art_0.png
+2025-11-08 01:01:01,869 | INFO | main_pipeline |   Completed artwork 0
+2025-11-08 01:01:01,869 | INFO | main_pipeline | [2/8] Processing: This dog hilariously interrupted a live weather report by stealing the reporter’s mic.
+2025-11-08 01:01:01,875 | INFO | main_pipeline |   Detected emotion: amusement (label: 1, confidence: 0.903)
+2025-11-08 01:01:01,875 | INFO | main_pipeline |   Generating art: outputs/art_1.png
+2025-11-08 01:01:02,050 | INFO | modules.art_generator | Saved procedural art to outputs/art_1.png
+2025-11-08 01:01:02,050 | INFO | main_pipeline |   Completed artwork 1
+2025-11-08 01:01:02,050 | INFO | main_pipeline | [3/8] Processing: Citizens express anger over government corruption scandal.
+2025-11-08 01:01:02,055 | INFO | main_pipeline |   Detected emotion: anger (label: 2, confidence: 0.697)
+2025-11-08 01:01:02,056 | INFO | main_pipeline |   Generating art: outputs/art_2.png
+2025-11-08 01:01:02,218 | INFO | modules.art_generator | Saved procedural art to outputs/art_2.png
+2025-11-08 01:01:02,218 | INFO | main_pipeline |   Completed artwork 2
+2025-11-08 01:01:02,219 | INFO | main_pipeline | [4/8] Processing: Users show annoyance after new phone update breaks key features.
+2025-11-08 01:01:02,224 | INFO | main_pipeline |   Detected emotion: annoyance (label: 3, confidence: 0.593)
+2025-11-08 01:01:02,224 | INFO | main_pipeline |   Generating art: outputs/art_3.png
+2025-11-08 01:01:02,387 | INFO | modules.art_generator | Saved procedural art to outputs/art_3.png
+2025-11-08 01:01:02,388 | INFO | main_pipeline |   Completed artwork 3
+2025-11-08 01:01:02,388 | INFO | main_pipeline | [5/8] Processing: Public approval rises for new renewable energy policies.
+2025-11-08 01:01:02,393 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.729)
+2025-11-08 01:01:02,393 | INFO | main_pipeline |   Generating art: outputs/art_4.png
+2025-11-08 01:01:02,557 | INFO | modules.art_generator | Saved procedural art to outputs/art_4.png
+2025-11-08 01:01:02,557 | INFO | main_pipeline |   Completed artwork 4
+2025-11-08 01:01:02,557 | INFO | main_pipeline | [6/8] Processing: Community shows caring spirit helping flood victims rebuild homes.
+2025-11-08 01:01:02,563 | INFO | main_pipeline |   Detected emotion: admiration (label: 0, confidence: 0.404)
+2025-11-08 01:01:02,563 | INFO | main_pipeline |   Generating art: outputs/art_5.png
+2025-11-08 01:01:02,730 | INFO | modules.art_generator | Saved procedural art to outputs/art_5.png
+2025-11-08 01:01:02,730 | INFO | main_pipeline |   Completed artwork 5
+2025-11-08 01:01:02,730 | INFO | main_pipeline | [7/8] Processing: People express confusion over sudden changes in social media algorithms.
+2025-11-08 01:01:02,735 | INFO | main_pipeline |   Detected emotion: confusion (label: 6, confidence: 0.880)
+2025-11-08 01:01:02,736 | INFO | main_pipeline |   Generating art: outputs/art_6.png
+2025-11-08 01:01:02,898 | INFO | modules.art_generator | Saved procedural art to outputs/art_6.png
+2025-11-08 01:01:02,898 | INFO | main_pipeline |   Completed artwork 6
+2025-11-08 01:01:02,898 | INFO | main_pipeline | [8/8] Processing: Astronomers spark curiosity after detecting a mysterious radio signal from deep space.
+2025-11-08 01:01:02,904 | INFO | main_pipeline |   Detected emotion: curiosity (label: 7, confidence: 0.516)
+2025-11-08 01:01:02,904 | INFO | main_pipeline |   Generating art: outputs/art_7.png
+2025-11-08 01:01:03,069 | INFO | modules.art_generator | Saved procedural art to outputs/art_7.png
+2025-11-08 01:01:03,069 | INFO | main_pipeline |   Completed artwork 7
+2025-11-08 01:01:03,069 | INFO | main_pipeline | Creating new metadata file.
+2025-11-08 01:01:03,069 | INFO | main_pipeline | Pipeline completed. Generated 8 artworks.
+2025-11-08 01:01:03,069 | INFO | main_pipeline | Metadata saved to: data/generated_metadata.json
+2025-11-08 01:06:20,831 | INFO | main_pipeline | Collecting Reddit posts...
+2025-11-08 01:06:20,831 | INFO | modules.data_collector | Saved 8 posts to data/raw_reddit_data.json
+2025-11-08 01:06:20,831 | INFO | main_pipeline | Initializing emotion detector...
+2025-11-08 01:06:20,831 | WARNING | models.emotion_detector | No checkpoints found inside models/fine_tuned_emotion_model/checkpoint-8142. Using folder directly.
+2025-11-08 01:06:20,832 | INFO | models.emotion_detector | Loading emotion model from models/fine_tuned_emotion_model/checkpoint-8142 on device cuda
+2025-11-08 01:06:21,082 | INFO | main_pipeline | Initializing art mapper...
+2025-11-08 01:06:21,082 | INFO | models.art_mapper_model | Initialized EmotionToArtMapper input_dim=28, output_dim=5
+2025-11-08 01:06:21,082 | INFO | modules.art_mapper | Using randomly initialized mapper (consider training it).
+2025-11-08 01:06:21,082 | INFO | main_pipeline | [1/8] Processing: The young scientist received global admiration for her groundbreaking climate research.
+2025-11-08 01:06:21,220 | INFO | main_pipeline |   Detected emotion: admiration (label: 0, confidence: 0.956)
+2025-11-08 01:06:21,220 | ERROR | main_pipeline |   ❌ Error processing title 'The young scientist received global admiration for her groundbreaking climate research.': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 01:06:21,220 | INFO | main_pipeline | [2/8] Processing: This dog hilariously interrupted a live weather report by stealing the reporter’s mic.
+2025-11-08 01:06:21,226 | INFO | main_pipeline |   Detected emotion: amusement (label: 1, confidence: 0.903)
+2025-11-08 01:06:21,226 | ERROR | main_pipeline |   ❌ Error processing title 'This dog hilariously interrupted a live weather report by stealing the reporter’s mic.': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 01:06:21,226 | INFO | main_pipeline | [3/8] Processing: Citizens express anger over government corruption scandal.
+2025-11-08 01:06:21,231 | INFO | main_pipeline |   Detected emotion: anger (label: 2, confidence: 0.697)
+2025-11-08 01:06:21,231 | ERROR | main_pipeline |   ❌ Error processing title 'Citizens express anger over government corruption scandal.': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 01:06:21,231 | INFO | main_pipeline | [4/8] Processing: Users show annoyance after new phone update breaks key features.
+2025-11-08 01:06:21,235 | INFO | main_pipeline |   Detected emotion: annoyance (label: 3, confidence: 0.593)
+2025-11-08 01:06:21,236 | ERROR | main_pipeline |   ❌ Error processing title 'Users show annoyance after new phone update breaks key features.': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 01:06:21,236 | INFO | main_pipeline | [5/8] Processing: Public approval rises for new renewable energy policies.
+2025-11-08 01:06:21,240 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.729)
+2025-11-08 01:06:21,240 | ERROR | main_pipeline |   ❌ Error processing title 'Public approval rises for new renewable energy policies.': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 01:06:21,240 | INFO | main_pipeline | [6/8] Processing: Community shows caring spirit helping flood victims rebuild homes.
+2025-11-08 01:06:21,245 | INFO | main_pipeline |   Detected emotion: admiration (label: 0, confidence: 0.404)
+2025-11-08 01:06:21,245 | ERROR | main_pipeline |   ❌ Error processing title 'Community shows caring spirit helping flood victims rebuild homes.': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 01:06:21,245 | INFO | main_pipeline | [7/8] Processing: People express confusion over sudden changes in social media algorithms.
+2025-11-08 01:06:21,250 | INFO | main_pipeline |   Detected emotion: confusion (label: 6, confidence: 0.880)
+2025-11-08 01:06:21,250 | ERROR | main_pipeline |   ❌ Error processing title 'People express confusion over sudden changes in social media algorithms.': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 01:06:21,250 | INFO | main_pipeline | [8/8] Processing: Astronomers spark curiosity after detecting a mysterious radio signal from deep space.
+2025-11-08 01:06:21,256 | INFO | main_pipeline |   Detected emotion: curiosity (label: 7, confidence: 0.516)
+2025-11-08 01:06:21,256 | ERROR | main_pipeline |   ❌ Error processing title 'Astronomers spark curiosity after detecting a mysterious radio signal from deep space.': ArtMapperService.map_emotion_probs_to_visuals() takes 2 positional arguments but 3 were given
+2025-11-08 01:06:21,256 | INFO | main_pipeline | 🎨 Pipeline completed. Generated 8 artworks.
+2025-11-08 01:06:21,256 | INFO | main_pipeline | 🗂️  Metadata saved to: data/generated_metadata.json
+2025-11-08 01:09:24,478 | INFO | main_pipeline | Collecting Reddit posts...
+2025-11-08 01:09:24,478 | INFO | modules.data_collector | Saved 8 posts to data/raw_reddit_data.json
+2025-11-08 01:09:24,478 | INFO | main_pipeline | Initializing emotion detector...
+2025-11-08 01:09:24,479 | WARNING | models.emotion_detector | No checkpoints found inside models/fine_tuned_emotion_model/checkpoint-8142. Using folder directly.
+2025-11-08 01:09:24,479 | INFO | models.emotion_detector | Loading emotion model from models/fine_tuned_emotion_model/checkpoint-8142 on device cuda
+2025-11-08 01:09:24,735 | INFO | main_pipeline | Initializing art mapper...
+2025-11-08 01:09:24,735 | INFO | models.art_mapper_model | Initialized EmotionToArtMapper input_dim=28, output_dim=5
+2025-11-08 01:09:24,735 | INFO | modules.art_mapper | 🎨 Using rule-based emotion → art mapper (interpretable mapping).
+2025-11-08 01:09:24,735 | INFO | main_pipeline | [1/8] Processing: The young scientist received global admiration for her groundbreaking climate research.
+2025-11-08 01:09:24,874 | INFO | main_pipeline |   Detected emotion: admiration (label: 0, confidence: 0.956)
+2025-11-08 01:09:24,874 | INFO | main_pipeline |   Generating art: outputs/art_0.png
+2025-11-08 01:09:24,874 | INFO | modules.art_generator | Loading Stable Diffusion model runwayml/stable-diffusion-v1-5 on cuda...
+2025-11-08 01:30:24,369 | INFO | modules.art_generator | Generating art with Stable Diffusion for prompt: An abstract artistic painting representing admiration, evoking feelings of admiration, colors inspired by emotional tones.
+2025-11-08 01:30:35,667 | INFO | modules.art_generator | Saved diffusion art to outputs/art_0.png
+2025-11-08 01:30:35,693 | INFO | main_pipeline |   ✅ Completed artwork 0
+2025-11-08 01:30:35,693 | INFO | main_pipeline | [2/8] Processing: This dog hilariously interrupted a live weather report by stealing the reporter’s mic.
+2025-11-08 01:30:35,708 | INFO | main_pipeline |   Detected emotion: amusement (label: 1, confidence: 0.903)
+2025-11-08 01:30:35,708 | INFO | main_pipeline |   Generating art: outputs/art_1.png
+2025-11-08 01:30:35,709 | INFO | modules.art_generator | Loading Stable Diffusion model runwayml/stable-diffusion-v1-5 on cuda...
+2025-11-08 01:30:40,450 | INFO | modules.art_generator | Generating art with Stable Diffusion for prompt: An abstract artistic painting representing amusement, evoking feelings of amusement, colors inspired by emotional tones.
+2025-11-08 01:30:51,429 | INFO | modules.art_generator | Saved diffusion art to outputs/art_1.png
+2025-11-08 01:30:51,454 | INFO | main_pipeline |   ✅ Completed artwork 1
+2025-11-08 01:30:51,455 | INFO | main_pipeline | [3/8] Processing: Citizens express anger over government corruption scandal.
+2025-11-08 01:30:51,466 | INFO | main_pipeline |   Detected emotion: anger (label: 2, confidence: 0.697)
+2025-11-08 01:30:51,466 | INFO | main_pipeline |   Generating art: outputs/art_2.png
+2025-11-08 01:30:51,466 | INFO | modules.art_generator | Loading Stable Diffusion model runwayml/stable-diffusion-v1-5 on cuda...
+2025-11-08 01:30:54,866 | INFO | modules.art_generator | Generating art with Stable Diffusion for prompt: An abstract artistic painting representing anger, evoking feelings of anger, colors inspired by emotional tones.
+2025-11-08 01:31:05,899 | INFO | modules.art_generator | Saved diffusion art to outputs/art_2.png
+2025-11-08 01:31:05,917 | INFO | main_pipeline |   ✅ Completed artwork 2
+2025-11-08 01:31:05,918 | INFO | main_pipeline | [4/8] Processing: Users show annoyance after new phone update breaks key features.
+2025-11-08 01:31:05,929 | INFO | main_pipeline |   Detected emotion: annoyance (label: 3, confidence: 0.593)
+2025-11-08 01:31:05,930 | INFO | main_pipeline |   Generating art: outputs/art_3.png
+2025-11-08 01:31:05,930 | INFO | modules.art_generator | Loading Stable Diffusion model runwayml/stable-diffusion-v1-5 on cuda...
+2025-11-08 01:31:10,002 | INFO | modules.art_generator | Generating art with Stable Diffusion for prompt: An abstract artistic painting representing annoyance, evoking feelings of annoyance, colors inspired by emotional tones.
+2025-11-08 01:31:21,029 | INFO | modules.art_generator | Saved diffusion art to outputs/art_3.png
+2025-11-08 01:31:21,049 | INFO | main_pipeline |   ✅ Completed artwork 3
+2025-11-08 01:31:21,049 | INFO | main_pipeline | [5/8] Processing: Public approval rises for new renewable energy policies.
+2025-11-08 01:31:21,054 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.729)
+2025-11-08 01:31:21,054 | INFO | main_pipeline |   Generating art: outputs/art_4.png
+2025-11-08 01:31:21,054 | INFO | modules.art_generator | Loading Stable Diffusion model runwayml/stable-diffusion-v1-5 on cuda...
+2025-11-08 01:31:23,790 | INFO | modules.art_generator | Generating art with Stable Diffusion for prompt: An abstract artistic painting representing neutral, evoking feelings of neutral, colors inspired by emotional tones.
+2025-11-08 01:31:34,882 | INFO | modules.art_generator | Saved diffusion art to outputs/art_4.png
+2025-11-08 01:31:34,894 | INFO | main_pipeline |   ✅ Completed artwork 4
+2025-11-08 01:31:34,895 | INFO | main_pipeline | [6/8] Processing: Community shows caring spirit helping flood victims rebuild homes.
+2025-11-08 01:31:34,902 | INFO | main_pipeline |   Detected emotion: admiration (label: 0, confidence: 0.404)
+2025-11-08 01:31:34,902 | INFO | main_pipeline |   Generating art: outputs/art_5.png
+2025-11-08 01:31:34,902 | INFO | modules.art_generator | Loading Stable Diffusion model runwayml/stable-diffusion-v1-5 on cuda...
+2025-11-08 01:31:37,694 | INFO | modules.art_generator | Generating art with Stable Diffusion for prompt: An abstract artistic painting representing admiration, evoking feelings of admiration, colors inspired by emotional tones.
+2025-11-08 01:31:48,782 | INFO | modules.art_generator | Saved diffusion art to outputs/art_5.png
+2025-11-08 01:31:48,787 | INFO | main_pipeline |   ✅ Completed artwork 5
+2025-11-08 01:31:48,788 | INFO | main_pipeline | [7/8] Processing: People express confusion over sudden changes in social media algorithms.
+2025-11-08 01:31:48,793 | INFO | main_pipeline |   Detected emotion: confusion (label: 6, confidence: 0.880)
+2025-11-08 01:31:48,793 | INFO | main_pipeline |   Generating art: outputs/art_6.png
+2025-11-08 01:31:48,793 | INFO | modules.art_generator | Loading Stable Diffusion model runwayml/stable-diffusion-v1-5 on cuda...
+2025-11-08 01:31:51,319 | INFO | modules.art_generator | Generating art with Stable Diffusion for prompt: An abstract artistic painting representing confusion, evoking feelings of confusion, colors inspired by emotional tones.
+2025-11-08 01:32:02,421 | INFO | modules.art_generator | Saved diffusion art to outputs/art_6.png
+2025-11-08 01:32:02,431 | INFO | main_pipeline |   ✅ Completed artwork 6
+2025-11-08 01:32:02,431 | INFO | main_pipeline | [8/8] Processing: Astronomers spark curiosity after detecting a mysterious radio signal from deep space.
+2025-11-08 01:32:02,438 | INFO | main_pipeline |   Detected emotion: curiosity (label: 7, confidence: 0.516)
+2025-11-08 01:32:02,438 | INFO | main_pipeline |   Generating art: outputs/art_7.png
+2025-11-08 01:32:02,438 | INFO | modules.art_generator | Loading Stable Diffusion model runwayml/stable-diffusion-v1-5 on cuda...
+2025-11-08 01:32:05,057 | INFO | modules.art_generator | Generating art with Stable Diffusion for prompt: An abstract artistic painting representing curiosity, evoking feelings of curiosity, colors inspired by emotional tones.
+2025-11-08 01:32:16,168 | INFO | modules.art_generator | Saved diffusion art to outputs/art_7.png
+2025-11-08 01:32:16,177 | INFO | main_pipeline |   ✅ Completed artwork 7
+2025-11-08 01:32:16,178 | INFO | main_pipeline | 🎨 Pipeline completed. Generated 16 artworks.
+2025-11-08 01:32:16,178 | INFO | main_pipeline | 🗂️  Metadata saved to: data/generated_metadata.json
+2025-11-08 08:45:15,079 | INFO | main_pipeline | Collecting Reddit posts...
+2025-11-08 08:45:15,079 | INFO | modules.data_collector | Saved 8 posts to data/raw_reddit_data.json
+2025-11-08 08:45:15,080 | INFO | main_pipeline | Initializing emotion detector...
+2025-11-08 08:45:15,080 | WARNING | models.emotion_detector | No checkpoints found inside models/fine_tuned_emotion_model/checkpoint-8142. Using folder directly.
+2025-11-08 08:45:15,080 | INFO | models.emotion_detector | Loading emotion model from models/fine_tuned_emotion_model/checkpoint-8142 on device cuda
+2025-11-08 08:45:15,663 | INFO | main_pipeline | Initializing art mapper...
+2025-11-08 08:45:15,665 | INFO | models.art_mapper_model | Initialized EmotionToArtMapper input_dim=28, output_dim=5
+2025-11-08 08:45:15,665 | INFO | modules.art_mapper | 🎨 Using rule-based emotion → art mapper (interpretable mapping).
+2025-11-08 08:45:15,666 | INFO | main_pipeline | [1/8] Processing: The young scientist received global admiration for her groundbreaking climate research.
+2025-11-08 08:45:15,852 | INFO | main_pipeline |   Detected emotion: admiration (label: 0, confidence: 0.956)
+2025-11-08 08:45:15,852 | INFO | main_pipeline |   Generating art: outputs/art_0.png
+2025-11-08 08:45:15,853 | INFO | modules.art_generator | Loading Stable Diffusion model runwayml/stable-diffusion-v1-5 on cuda...
+2025-11-08 08:45:25,710 | INFO | modules.art_generator | Generating art with Stable Diffusion for prompt: An abstract artistic painting representing admiration, evoking feelings of admiration, colors inspired by emotional tones.
+2025-11-08 08:45:37,217 | INFO | modules.art_generator | Saved diffusion art to outputs/art_0.png
+2025-11-08 08:45:37,223 | INFO | main_pipeline |   ✅ Completed artwork 0
+2025-11-08 08:45:37,223 | INFO | main_pipeline | [2/8] Processing: This dog hilariously interrupted a live weather report by stealing the reporter’s mic.
+2025-11-08 08:45:37,235 | INFO | main_pipeline |   Detected emotion: amusement (label: 1, confidence: 0.903)
+2025-11-08 08:45:37,236 | INFO | main_pipeline |   Generating art: outputs/art_1.png
+2025-11-08 08:45:37,236 | INFO | modules.art_generator | Loading Stable Diffusion model runwayml/stable-diffusion-v1-5 on cuda...
+2025-11-08 08:45:41,607 | INFO | modules.art_generator | Generating art with Stable Diffusion for prompt: An abstract artistic painting representing amusement, evoking feelings of amusement, colors inspired by emotional tones.
+2025-11-08 08:45:52,829 | INFO | modules.art_generator | Saved diffusion art to outputs/art_1.png
+2025-11-08 08:45:52,863 | INFO | main_pipeline |   ✅ Completed artwork 1
+2025-11-08 08:45:52,863 | INFO | main_pipeline | [3/8] Processing: Citizens express anger over government corruption scandal.
+2025-11-08 08:45:52,876 | INFO | main_pipeline |   Detected emotion: anger (label: 2, confidence: 0.697)
+2025-11-08 08:45:52,876 | INFO | main_pipeline |   Generating art: outputs/art_2.png
+2025-11-08 08:45:52,876 | INFO | modules.art_generator | Loading Stable Diffusion model runwayml/stable-diffusion-v1-5 on cuda...
+2025-11-08 08:45:58,298 | INFO | modules.art_generator | Generating art with Stable Diffusion for prompt: An abstract artistic painting representing anger, evoking feelings of anger, colors inspired by emotional tones.
+2025-11-08 08:46:09,328 | INFO | modules.art_generator | Saved diffusion art to outputs/art_2.png
+2025-11-08 08:46:09,348 | INFO | main_pipeline |   ✅ Completed artwork 2
+2025-11-08 08:46:09,348 | INFO | main_pipeline | [4/8] Processing: Users show annoyance after new phone update breaks key features.
+2025-11-08 08:46:09,355 | INFO | main_pipeline |   Detected emotion: annoyance (label: 3, confidence: 0.593)
+2025-11-08 08:46:09,355 | INFO | main_pipeline |   Generating art: outputs/art_3.png
+2025-11-08 08:46:09,355 | INFO | modules.art_generator | Loading Stable Diffusion model runwayml/stable-diffusion-v1-5 on cuda...
+2025-11-08 08:46:12,070 | INFO | modules.art_generator | Generating art with Stable Diffusion for prompt: An abstract artistic painting representing annoyance, evoking feelings of annoyance, colors inspired by emotional tones.
+2025-11-08 08:46:23,118 | INFO | modules.art_generator | Saved diffusion art to outputs/art_3.png
+2025-11-08 08:46:23,134 | INFO | main_pipeline |   ✅ Completed artwork 3
+2025-11-08 08:46:23,134 | INFO | main_pipeline | [5/8] Processing: Public approval rises for new renewable energy policies.
+2025-11-08 08:46:23,140 | INFO | main_pipeline |   Detected emotion: neutral (label: 27, confidence: 0.729)
+2025-11-08 08:46:23,140 | INFO | main_pipeline |   Generating art: outputs/art_4.png
+2025-11-08 08:46:23,140 | INFO | modules.art_generator | Loading Stable Diffusion model runwayml/stable-diffusion-v1-5 on cuda...
+2025-11-08 08:46:26,503 | INFO | modules.art_generator | Generating art with Stable Diffusion for prompt: An abstract artistic painting representing neutral, evoking feelings of neutral, colors inspired by emotional tones.
+2025-11-08 08:46:37,573 | INFO | modules.art_generator | Saved diffusion art to outputs/art_4.png
+2025-11-08 08:46:37,623 | INFO | main_pipeline |   ✅ Completed artwork 4
+2025-11-08 08:46:37,623 | INFO | main_pipeline | [6/8] Processing: Community shows caring spirit helping flood victims rebuild homes.
+2025-11-08 08:46:37,630 | INFO | main_pipeline |   Detected emotion: admiration (label: 0, confidence: 0.404)
+2025-11-08 08:46:37,630 | INFO | main_pipeline |   Generating art: outputs/art_5.png
+2025-11-08 08:46:37,630 | INFO | modules.art_generator | Loading Stable Diffusion model runwayml/stable-diffusion-v1-5 on cuda...
+2025-11-08 08:46:39,934 | INFO | modules.art_generator | Generating art with Stable Diffusion for prompt: An abstract artistic painting representing admiration, evoking feelings of admiration, colors inspired by emotional tones.
+2025-11-08 08:46:50,959 | INFO | modules.art_generator | Saved diffusion art to outputs/art_5.png
+2025-11-08 08:46:50,975 | INFO | main_pipeline |   ✅ Completed artwork 5
+2025-11-08 08:46:50,976 | INFO | main_pipeline | [7/8] Processing: People express confusion over sudden changes in social media algorithms.
+2025-11-08 08:46:50,982 | INFO | main_pipeline |   Detected emotion: confusion (label: 6, confidence: 0.880)
+2025-11-08 08:46:50,982 | INFO | main_pipeline |   Generating art: outputs/art_6.png
+2025-11-08 08:46:50,982 | INFO | modules.art_generator | Loading Stable Diffusion model runwayml/stable-diffusion-v1-5 on cuda...
+2025-11-08 08:46:54,266 | INFO | modules.art_generator | Generating art with Stable Diffusion for prompt: An abstract artistic painting representing confusion, evoking feelings of confusion, colors inspired by emotional tones.
+2025-11-08 08:47:05,373 | INFO | modules.art_generator | Saved diffusion art to outputs/art_6.png
+2025-11-08 08:47:05,394 | INFO | main_pipeline |   ✅ Completed artwork 6
+2025-11-08 08:47:05,394 | INFO | main_pipeline | [8/8] Processing: Astronomers spark curiosity after detecting a mysterious radio signal from deep space.
+2025-11-08 08:47:05,404 | INFO | main_pipeline |   Detected emotion: curiosity (label: 7, confidence: 0.516)
+2025-11-08 08:47:05,404 | INFO | main_pipeline |   Generating art: outputs/art_7.png
+2025-11-08 08:47:05,404 | INFO | modules.art_generator | Loading Stable Diffusion model runwayml/stable-diffusion-v1-5 on cuda...
+2025-11-08 08:47:07,680 | INFO | modules.art_generator | Generating art with Stable Diffusion for prompt: An abstract artistic painting representing curiosity, evoking feelings of curiosity, colors inspired by emotional tones.
+2025-11-08 08:47:18,809 | INFO | modules.art_generator | Saved diffusion art to outputs/art_7.png
+2025-11-08 08:47:18,824 | INFO | main_pipeline |   ✅ Completed artwork 7
+2025-11-08 08:47:18,825 | INFO | main_pipeline | Creating new metadata file.
+2025-11-08 08:47:18,826 | INFO | main_pipeline | 🎨 Pipeline completed. Generated 8 artworks.
+2025-11-08 08:47:18,826 | INFO | main_pipeline | 🗂️  Metadata saved to: data/generated_metadata.json

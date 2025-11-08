@@ -1,0 +1,258 @@
+[
+  {
+    "index": 0,
+    "title": "The young scientist received global admiration for her groundbreaking climate research.",
+    "dominant_emotion": 0,
+    "emotion_name": "admiration",
+    "confidence": 0.9555152654647827,
+    "top_emotions": [
+      [
+        0,
+        "admiration",
+        0.9555152654647827
+      ],
+      [
+        27,
+        "neutral",
+        0.010654177516698837
+      ],
+      [
+        15,
+        "gratitude",
+        0.008326461538672447
+      ]
+    ],
+    "visual_params": {
+      "color_hue": 0.21566076611148827,
+      "texture": 0.7114934001696758,
+      "brush": 0.40841629794073114,
+      "symmetry": 0.5437848731593884,
+      "randomness": 0.39963961421890676
+    },
+    "art_path": "outputs/art_0.png"
+  },
+  {
+    "index": 1,
+    "title": "This dog hilariously interrupted a live weather report by stealing the reporter’s mic.",
+    "dominant_emotion": 1,
+    "emotion_name": "amusement",
+    "confidence": 0.9027069807052612,
+    "top_emotions": [
+      [
+        1,
+        "amusement",
+        0.9027069807052612
+      ],
+      [
+        27,
+        "neutral",
+        0.04449805989861488
+      ],
+      [
+        17,
+        "joy",
+        0.011403702199459076
+      ]
+    ],
+    "visual_params": {
+      "color_hue": 0.11830425207711699,
+      "texture": 0.8935234831517219,
+      "brush": 0.764638656372543,
+      "symmetry": 0.42292460282007893,
+      "randomness": 0.8945287524431329
+    },
+    "art_path": "outputs/art_1.png"
+  },
+  {
+    "index": 2,
+    "title": "Citizens express anger over government corruption scandal.",
+    "dominant_emotion": 2,
+    "emotion_name": "anger",
+    "confidence": 0.6973993182182312,
+    "top_emotions": [
+      [
+        2,
+        "anger",
+        0.6973993182182312
+      ],
+      [
+        27,
+        "neutral",
+        0.12012248486280441
+      ],
+      [
+        3,
+        "annoyance",
+        0.11209074407815933
+      ]
+    ],
+    "visual_params": {
+      "color_hue": 0,
+      "texture": 0.8775047599048174,
+      "brush": 0.7909801681601649,
+      "symmetry": 0.18497369266512875,
+      "randomness": 0.9376636298514099
+    },
+    "art_path": "outputs/art_2.png"
+  },
+  {
+    "index": 3,
+    "title": "Users show annoyance after new phone update breaks key features.",
+    "dominant_emotion": 3,
+    "emotion_name": "annoyance",
+    "confidence": 0.5928673148155212,
+    "top_emotions": [
+      [
+        3,
+        "annoyance",
+        0.5928673148155212
+      ],
+      [
+        27,
+        "neutral",
+        0.19374999403953552
+      ],
+      [
+        2,
+        "anger",
+        0.10303895175457001
+      ]
+    ],
+    "visual_params": {
+      "color_hue": 0.09649136779713881,
+      "texture": 0.6235726305026952,
+      "brush": 0.5012445307223726,
+      "symmetry": 0.2748214894570725,
+      "randomness": 0.7357088306103609
+    },
+    "art_path": "outputs/art_3.png"
+  },
+  {
+    "index": 4,
+    "title": "Public approval rises for new renewable energy policies.",
+    "dominant_emotion": 27,
+    "emotion_name": "neutral",
+    "confidence": 0.7293626666069031,
+    "top_emotions": [
+      [
+        27,
+        "neutral",
+        0.7293626666069031
+      ],
+      [
+        4,
+        "approval",
+        0.19880802929401398
+      ],
+      [
+        0,
+        "admiration",
+        0.014866259880363941
+      ]
+    ],
+    "visual_params": {
+      "color_hue": 0.5868306278908864,
+      "texture": 0.47916696329283304,
+      "brush": 0.4945488460959799,
+      "symmetry": 0.5390238761121655,
+      "randomness": 0.4552232882254427
+    },
+    "art_path": "outputs/art_4.png"
+  },
+  {
+    "index": 5,
+    "title": "Community shows caring spirit helping flood victims rebuild homes.",
+    "dominant_emotion": 0,
+    "emotion_name": "admiration",
+    "confidence": 0.40383726358413696,
+    "top_emotions": [
+      [
+        0,
+        "admiration",
+        0.40383726358413696
+      ],
+      [
+        27,
+        "neutral",
+        0.2990149259567261
+      ],
+      [
+        4,
+        "approval",
+        0.1034390926361084
+      ]
+    ],
+    "visual_params": {
+      "color_hue": 0.26453768074743267,
+      "texture": 0.7149379075796034,
+      "brush": 0.38226907980570324,
+      "symmetry": 0.4616383063831865,
+      "randomness": 0.37504749385150166
+    },
+    "art_path": "outputs/art_5.png"
+  },
+  {
+    "index": 6,
+    "title": "People express confusion over sudden changes in social media algorithms.",
+    "dominant_emotion": 6,
+    "emotion_name": "confusion",
+    "confidence": 0.8800840377807617,
+    "top_emotions": [
+      [
+        6,
+        "confusion",
+        0.8800840377807617
+      ],
+      [
+        27,
+        "neutral",
+        0.050337329506874084
+      ],
+      [
+        7,
+        "curiosity",
+        0.020660027861595154
+      ]
+    ],
+    "visual_params": {
+      "color_hue": 0.450547158473713,
+      "texture": 0.8452420130980406,
+      "brush": 0.47209629073646453,
+      "symmetry": 0.4172132608678977,
+      "randomness": 0.7944247401351878
+    },
+    "art_path": "outputs/art_6.png"
+  },
+  {
+    "index": 7,
+    "title": "Astronomers spark curiosity after detecting a mysterious radio signal from deep space.",
+    "dominant_emotion": 7,
+    "emotion_name": "curiosity",
+    "confidence": 0.5156625509262085,
+    "top_emotions": [
+      [
+        7,
+        "curiosity",
+        0.5156625509262085
+      ],
+      [
+        27,
+        "neutral",
+        0.14902639389038086
+      ],
+      [
+        13,
+        "excitement",
+        0.13641493022441864
+      ]
+    ],
+    "visual_params": {
+      "color_hue": 0.6893366366635141,
+      "texture": 0.34144582146225866,
+      "brush": 0.3005810554646359,
+      "symmetry": 0.5652875534244335,
+      "randomness": 0.3360933786191155
+    },
+    "art_path": "outputs/art_7.png"
+  }
+]
